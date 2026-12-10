@@ -7,7 +7,7 @@ Verificar manualmente el funcionamiento de las funcionalidades sociales de Chusp
 ### Pantallas incluidas
 
 | Pantalla | Ruta |
-|---|---|
+| --- | --- |
 | Muro general | `/local/chuspasocial/index.php` |
 | Muro de curso | `/local/chuspasocial/course.php?id=<ID_CURSO>` |
 | Perfil social | `/local/chuspasocial/profile.php?id=<ID_USUARIO>` |
@@ -76,7 +76,7 @@ Adaptar la URL base a la instalación del ejecutor sin modificar las rutas del p
 ### Usuarios y cursos
 
 | Usuario | Nombre | Rol | Matrícula |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Administrador existente | Administrador | Administrador | No requerida |
 | soc1367_docente | Docente Social | Profesor editor | SOC1367-A y SOC1367-B |
 | soc1367_a | Estudiante Alfa | Estudiante | SOC1367-A |
@@ -86,7 +86,7 @@ Adaptar la URL base a la instalación del ejecutor sin modificar las rutas del p
 Crear los siguientes cursos mediante la administración de Moodle:
 
 | Nombre completo | Nombre corto |
-|---|---|
+| --- | --- |
 | Curso Social A | SOC1367-A |
 | Curso Social B | SOC1367-B |
 
@@ -765,7 +765,7 @@ Registrar como bloqueadas las comprobaciones parciales que dependan de datos que
 Completar esta tabla durante la ejecución independiente del checklist. No registrar resultados anticipados.
 
 | ID | Resultado real | Estado (Pasa/Falla/Bloqueado) | Evidencia | Bug (#) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | SOC-CHK-SOC-01 | | | | |
 | SOC-CHK-SOC-02 | | | | |
 | SOC-CHK-SOC-03 | | | | |
