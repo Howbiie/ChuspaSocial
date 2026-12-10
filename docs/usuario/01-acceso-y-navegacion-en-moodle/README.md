@@ -246,6 +246,6 @@ Durante las pruebas se identificó inicialmente que solo estaba disponible el id
 
 ## 5. Navegación del manual
 
-- [Índice del manual de usuario](../README.md)
-- [Anterior: Índice del manual de usuario](../README.md)
-- [Siguiente: Capítulo 02. Muro general y publicaciones](../02-muro-general-y-publicaciones/README.md)
+- Índice del manual de usuario (pendiente de incorporación).
+- Anterior: Índice del manual de usuario (pendiente de incorporación).
+- Siguiente: Capítulo 02. Muro general y publicaciones (pendiente de incorporación).
