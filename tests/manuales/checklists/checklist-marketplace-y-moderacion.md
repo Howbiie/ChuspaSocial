@@ -132,7 +132,7 @@ Crear los anuncios A y B mediante los casos 02 y 03. No crearlos anticipadamente
 | Descripción | Libro de prueba de algebra | Libro de prueba de fisica |
 | Precio | 50.50 | 75.00 |
 | Materia | SOC1368-ALG | SOC1368-FIS |
-| Contacto externo | vendedor-a@example.invalid | Vacío |
+| Contacto externo | `vendedor-a@example.invalid` | Vacío |
 | Fotografías | Ninguna | Ninguna |
 
 Preparar adicionalmente tres imágenes PNG válidas de 100 x 100 píxeles, denominadas foto1.png, foto2.png y foto3.png, y una cuarta imagen foto4.png de las mismas características.
@@ -545,7 +545,7 @@ Los casos afectados distinguen el comportamiento funcional esperado de las limit
 
 **Escenario:** Se consulta un anuncio con información de contacto externo.
 
-**Datos de entrada:** ID_A; contacto vendedor-a@example.invalid; usuario soc1368_est_b.
+**Datos de entrada:** ID_A; contacto `vendedor-a@example.invalid`; usuario soc1368_est_b.
 
 **Pasos de ejecución:**
 
@@ -553,7 +553,7 @@ Los casos afectados distinguen el comportamiento funcional esperado de las limit
 2. Abrir listing.php?id=ID_A.
 3. Localizar el contacto externo y la advertencia asociada.
 
-**Resultado esperado:** Se muestra vendedor-a@example.invalid y el texto Este contacto es externo a la institución.
+**Resultado esperado:** Se muestra `vendedor-a@example.invalid` y el texto Este contacto es externo a la institución.
 
 No se debe enviar ningún mensaje al contacto externo ficticio.
 
@@ -650,8 +650,8 @@ require(['core/ajax'], function(ajax) {
 });
 ```
 
-6. Registrar la respuesta real.
-7. Consultar, mediante el administrador de base de datos local, la tabla de reportes para verificar la existencia del registro.
+1. Registrar la respuesta real.
+2. Consultar, mediante el administrador de base de datos local, la tabla de reportes para verificar la existencia del registro.
 
 **Resultado esperado:** El servicio devuelve status=true y se crea exactamente un reporte correspondiente al anuncio, usuario y motivo indicados.
 
@@ -787,7 +787,7 @@ require(['core/ajax'], function(ajax) {
 });
 ```
 
-7. Comprobar si la respuesta contiene el anuncio ocultado.
+1. Comprobar si la respuesta contiene el anuncio ocultado.
 
 **Resultado esperado:** El anuncio ocultado no aparece en las búsquedas, en Mis cursos ni en las consultas AJAX. El acceso directo no debe permitir consultar el contenido ocultado como un estudiante normal.
 
